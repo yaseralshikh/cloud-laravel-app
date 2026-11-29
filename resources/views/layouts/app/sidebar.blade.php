@@ -35,6 +35,7 @@
                     @csrf
 
                     <flux:button type="submit" variant="ghost" class="w-full">
+                        <flux:flag :country="app()->isLocale('ar') ? 'GB' : 'SA'" size="xs" aria-hidden="true" />
                         {{ app()->isLocale('ar') ? __('messages.language-english') : __('messages.language-arabic') }}
                     </flux:button>
                 </form>
